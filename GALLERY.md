@@ -24,5 +24,5 @@ Housing
 Motor car
 
 ![](Images/20160322_143327051_iOS.png)
-Raspberry Pi and USB Hub(underneith)
+Raspberry Pi Zero and USB Hub(underneith)
 

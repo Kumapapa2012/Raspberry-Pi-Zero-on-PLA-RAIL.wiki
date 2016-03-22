@@ -6,7 +6,7 @@ Now initial setup has been finished.
 	Web server for Remote control(Ngnix + PHP)
 	DRV8830 Motor Driver (i2c)
 Here are pics:
-
+![](https://github.com/Kumapapa2012/Raspberry-Pi-Zero-on-PLA-RAIL/wiki/images/20160322_142952850_iOS.jpg)
 Based on JR Freight Train "Blue Thunder"
 
 Right: Motor and Motor Driver

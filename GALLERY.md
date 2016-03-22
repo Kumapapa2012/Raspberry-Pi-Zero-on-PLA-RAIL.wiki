@@ -7,7 +7,7 @@ Now initial setup has been finished.
 * 	DRV8830 Motor Driver (i2c)
 Here are pics:
 
-![](wiki/Images/20160322_142952850_iOS.png)
+![](Images/20160322_142952850_iOS.png)
 Based on JR Freight Train "Blue Thunder"
 
 ![](wiki/Images/20160322_143015029_iOS.png)

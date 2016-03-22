@@ -10,7 +10,7 @@ This is a demo [Video](Images/WIN_20160322_23_23_58_Pro.mp4).
 Here are pics:
 
 ![](Images/20160322_142952850_iOS.png)
-Based on JR Freight Train "Blue Thunder"
+Based on [JR Freight Train "Blue Thunder"](https://www.google.co.jp/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=TOMY+Blue+Thunder)
 
 ![](Images/20160322_143015029_iOS.png)
 * Right: Motor and Motor Driver

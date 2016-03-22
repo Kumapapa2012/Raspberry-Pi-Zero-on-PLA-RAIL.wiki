@@ -10,19 +10,19 @@ Here are pics:
 ![](Images/20160322_142952850_iOS.png)
 Based on JR Freight Train "Blue Thunder"
 
-![](wiki/Images/20160322_143015029_iOS.png)
+![](Images/20160322_143015029_iOS.png)
 Right: Motor and Motor Driver
 Middle: Raspberry Pi Zero and USB Hub
 Left: Mobile Battery with Max 2.4A output.
 
-![](wiki/Images/20160322_143311502_iOS.png)
+![](Images/20160322_143311502_iOS.png)
 Housing
 
-![](wiki/Images/20160322_143322108_iOS.png)
+![](Images/20160322_143322108_iOS.png)
 Motor car
 
-![](wiki/Images/20160322_143327051_iOS.png)
+![](Images/20160322_143327051_iOS.png)
 Raspberry Pi and USB Hub(underneith)
 
 Video:
-![](wiki/Images/WIN_20160322_23_23_58_Pro.mp4)
+![](Images/WIN_20160322_23_23_58_Pro.mp4)

@@ -9,7 +9,7 @@ Now initial setup has been finished.
 	Web server for Remote control(Ngnix + PHP)
 	DRV8830 Motor Driver (i2c)
 Here are pics:
-![](Images/20160322_142952850_iOS.jpg)
+![](Images/20160322_142952850_iOS.png)
 Based on JR Freight Train "Blue Thunder"
 
 Right: Motor and Motor Driver

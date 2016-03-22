@@ -1,10 +1,12 @@
 Welcome to the Raspberry-Pi-Zero-on-PLA-RAIL wiki!
 This project is on the way.
-Now initial setup has been finished.
+Now basic setup has been finished.
 * 	Raspberry Pi Zero OS setup
 * 	Wifi setting
 * 	Web server for Remote control(Ngnix + PHP)
 * 	DRV8830 Motor Driver (i2c)
+
+This is a demo [Video](Images/WIN_20160322_23_23_58_Pro.mp4).
 Here are pics:
 
 ![](Images/20160322_142952850_iOS.png)
@@ -24,5 +26,3 @@ Motor car
 ![](Images/20160322_143327051_iOS.png)
 Raspberry Pi and USB Hub(underneith)
 
-Video:
-![](Images/WIN_20160322_23_23_58_Pro.mp4)

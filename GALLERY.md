@@ -7,22 +7,22 @@ Now initial setup has been finished.
 * 	DRV8830 Motor Driver (i2c)
 Here are pics:
 
-![](Images/20160322_142952850_iOS.png)
+![](wiki/Images/20160322_142952850_iOS.png)
 Based on JR Freight Train "Blue Thunder"
 
-![](Images/20160322_143015029_iOS.png)
+![](wiki/Images/20160322_143015029_iOS.png)
 Right: Motor and Motor Driver
 Middle: Raspberry Pi Zero and USB Hub
 Left: Mobile Battery with Max 2.4A output.
 
-![](Images/20160322_143311502_iOS.png)
+![](wiki/Images/20160322_143311502_iOS.png)
 Housing
 
-![](Images/20160322_143322108_iOS.png)
+![](wiki/Images/20160322_143322108_iOS.png)
 Motor car
 
-![](Images/20160322_143327051_iOS.png)
+![](wiki/Images/20160322_143327051_iOS.png)
 Raspberry Pi and USB Hub(underneith)
 
 Video:
-![](Images/WIN_20160322_23_23_58_Pro.mp4)
+![](wiki/Images/WIN_20160322_23_23_58_Pro.mp4)
